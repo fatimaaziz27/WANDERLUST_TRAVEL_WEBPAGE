@@ -152,7 +152,7 @@ section{overflow:hidden}
 .package_btn:hover{background:var(--gold-d);transform:translateY(-2px)}
 
 /* ---------- Special offer ---------- */
-.special-offer{position:relative;min-height:520px;display:flex;align-items:center;justify-content:center;padding:80px 7%;background:url("maldives.webp") center/cover no-repeat fixed}
+.special-offer{position:relative;min-height:520px;display:flex;align-items:center;justify-content:center;padding:80px 7%;background:url("Maldives.webp") center/cover no-repeat fixed}
 .offer-overlay{position:absolute;inset:0;background:rgba(0,0,0,.58)}
 .offer-content{position:relative;z-index:2;max-width:750px;text-align:center;color:#fff}
 .offer-label{color:#fff;font-size:14px;letter-spacing:4px}
